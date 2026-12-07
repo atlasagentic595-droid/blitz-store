@@ -188,7 +188,7 @@
     { id: 'contrast-trim-crop-tank', x: .528, y: .44 },
     { id: 'high-rise-bike-short', x: .528, y: .575 },
     { id: 'banded-racer-bra', x: .652, y: .385 },
-    { id: 'one-shoulder-strap-bra', x: .812, y: .405, left: true }
+    { id: 'one-shoulder-strap-bra', x: .787, y: .425, left: true }
   ];
   var stageImg = $('#stageImg'), hsWrap = $('#hotspots');
   hsWrap.innerHTML = SPOTS.map(function (s, i) {
