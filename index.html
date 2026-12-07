@@ -14,7 +14,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/store.css?v=5">
+<link rel="stylesheet" href="css/store.css?v=8">
 </head>
 <body>
 <a class="skip" href="#shop">Skip to products</a>
@@ -31,6 +31,7 @@
       <a href="#shop" data-cat="Tops">Tops</a>
       <a href="#shop" data-cat="Shorts">Shorts</a>
       <a href="#shop" data-cat="Jackets">Jackets</a>
+      <a href="#fit" class="nav-fit">Fitting room <em>New</em></a>
     </nav>
     <button class="bag-btn" id="bagBtn" aria-label="Open your bag, 0 items"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l-1 12H6z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg><span class="bag-n" id="bagN">0</span></button>
   </div>
@@ -54,6 +55,7 @@
           <p class="hero-sub">Sports bras, leggings, tanks, shorts and layers in 50 colors. Soft, sculpting fabric that stays where you put it.</p>
           <div class="hero-ctas">
             <a class="btn btn-ink" href="#shop">Shop the collection</a>
+            <a class="btn btn-glass" href="#fit">Try it on</a>
             <span class="hint"><i aria-hidden="true"></i>Tap a dot to shop the look</span>
           </div>
         </div>
@@ -78,8 +80,39 @@
     <div class="grid" id="grid"></div>
   </section>
 
+  <!-- FITTING ROOM -->
+  <section class="fit reveal" id="fit" aria-labelledby="fit-h">
+    <div class="wrap">
+      <div class="fit-head">
+        <div>
+          <p class="eyebrow dark">Virtual fitting room</p>
+          <h2 class="h2" id="fit-h">Try it on.</h2>
+        </div>
+        <p>Pick a top and a bottom and see them together on one model. Every piece, every pairing.</p>
+      </div>
+      <div class="fit-grid">
+        <div class="rail-wrap"><p class="rail-h">Tops</p><div class="rail" id="railTops" role="radiogroup" aria-label="Tops"></div></div>
+        <div class="fit-stage" id="fitStage" aria-live="polite">
+          <img class="fb" id="fitBot" alt="" width="900" height="1200">
+          <img class="ft" id="fitTop" alt="" width="900" height="1200">
+          <div class="scan" id="fitScan" aria-hidden="true"></div>
+          <div class="fit-grid-fx" aria-hidden="true"></div>
+          <p class="sr-only" id="fitSay"></p>
+        </div>
+        <div class="rail-wrap"><p class="rail-h">Bottoms</p><div class="rail" id="railBots" role="radiogroup" aria-label="Bottoms"></div></div>
+      </div>
+      <div class="fit-bar">
+        <div class="fit-sum" id="fitSum"></div>
+        <div class="fit-act">
+          <button class="btn btn-glass" type="button" id="fitShuffle"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 3h5v5M4 20 21 3M21 16v5h-5M15 15l6 6M4 4l5 5"/></svg>Shuffle</button>
+          <button class="btn btn-pink" type="button" id="fitAdd">Add the look</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <!-- LOOKBOOK -->
-  <section class="wrap looks" aria-labelledby="looks-h">
+  <section class="wrap looks reveal" aria-labelledby="looks-h">
     <div class="looks-head">
       <h2 class="h2" id="looks-h">Out in it.</h2>
       <p>Track mornings, kettlebell sets, the walk home. Tap a piece to shop it.</p>
@@ -179,9 +212,18 @@
   <p>Checkout is opening soon. Shipping times, costs and our return policy will be listed here before the first order ships.</p>
 </dialog>
 
+<dialog class="info-dlg" id="lookDlg" aria-labelledby="lookH">
+  <button class="x" type="button" data-close aria-label="Close">✕</button>
+  <h2 id="lookH">Add the look</h2>
+  <div id="lookRows"></div>
+  <p class="err" id="lookErr" role="alert"></p>
+  <button class="btn btn-pink add" type="button" id="lookAdd">Add both to bag</button>
+</dialog>
+
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
 <script src="data/catalog.js?v=8"></script>
-<script src="js/store.js?v=5"></script>
+<script src="data/fit.js?v=2"></script>
+<script src="js/store.js?v=7"></script>
 </body>
 </html>

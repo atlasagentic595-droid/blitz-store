@@ -208,6 +208,106 @@
   }
   placeSpots(); window.addEventListener('resize', placeSpots);
 
+  // ---------- fitting room: any top over any bottom on one model ----------
+  (function () {
+    var F = window.BLITZ_FIT; if (!F || !F.tops.length || !F.bottoms.length) { $('#fit').hidden = true; return; }
+    var stage = $('#fitStage'), topImg = $('#fitTop'), botImg = $('#fitBot'), scan = $('#fitScan');
+    var cur = { t: 0, b: 0 }, busy = false, lastTop = null, lastBot = null, pending = null;
+    function railItem(kind, x, i) {
+      var p = byId[x.id];
+      return '<button class="ri" type="button" role="radio" aria-checked="' + (i === 0) + '" data-' + kind + '="' + i + '"><img src="' + p.colors[0].images[0] + '-sm.webp" alt="" loading="lazy"><span><b>' + esc(p.name) + '</b><span>' + money(p.price) + '</span></span></button>';
+    }
+    $('#railTops').innerHTML = F.tops.map(function (x, i) { return railItem('t', x, i); }).join('');
+    $('#railBots').innerHTML = F.bottoms.map(function (x, i) { return railItem('b', x, i); }).join('');
+    function summary() {
+      var t = byId[F.tops[cur.t].id], b = byId[F.bottoms[cur.b].id];
+      $('#fitSum').innerHTML = '<b>' + esc(t.name) + '</b> + <b>' + esc(b.name) + '</b><span class="tot">' + money(t.price + b.price) + '</span>';
+      $('#fitSay').textContent = 'Now wearing the ' + t.name + ' with the ' + b.name + '.';
+      topImg.alt = 'Model wearing the ' + t.name + ' and the ' + b.name;
+      $$('#railTops .ri').forEach(function (r) { r.setAttribute('aria-checked', +r.dataset.t === cur.t); });
+      $$('#railBots .ri').forEach(function (r) { r.setAttribute('aria-checked', +r.dataset.b === cur.b); });
+    }
+    function show(t, b, instant) {
+      if (busy) { pending = [t, b]; return; } busy = true;
+      var top = F.tops[t], bot = F.bottoms[b], combo = (F.combos || {})[top.id + '|' + bot.id];
+      var topSrc = combo || top.img, hem = combo ? 100 : top.hem;
+      var changeTop = topSrc !== lastTop || instant, changeBot = bot.img !== lastBot && (!combo || instant);
+      cur = { t: t, b: b }; lastTop = topSrc; if (changeBot) lastBot = bot.img; summary();
+      var jobs = [];
+      if (changeBot) jobs.push(swap(botImg, bot.img, null));
+      if (changeTop) jobs.push(swap(topImg, topSrc, hem));
+      var from = changeTop ? 0 : hem, to = changeBot || combo ? 100 : hem;
+      if (!instant) { scan.style.setProperty('--from', from + '%'); scan.style.setProperty('--to', to + '%'); scan.classList.remove('go'); void scan.offsetWidth; scan.classList.add('go'); }
+      Promise.all(jobs).then(function () { busy = false; if (pending) { var q = pending; pending = null; show(q[0], q[1]); } });
+      function swap(el, src, hem) {
+        return new Promise(function (done) {
+          var im = new Image(); im.src = src;
+          var go = function () {
+            if (instant) { el.src = src; if (hem != null) el.style.setProperty('--hem', hem); return done(); }
+            var layer = el.cloneNode(); layer.removeAttribute('id'); layer.src = src; layer.classList.add('incoming'); layer.alt = '';
+            if (hem != null) layer.style.setProperty('--hem', hem);
+            layer.style.clipPath = 'inset(0 0 100% 0)';
+            el.after(layer); void layer.offsetWidth; layer.style.clipPath = 'inset(0 0 0% 0)';
+            setTimeout(function () { el.src = src; if (hem != null) el.style.setProperty('--hem', hem); setTimeout(function () { layer.remove(); done(); }, 60); }, 720);
+          };
+          im.decode ? im.decode().then(go, go) : (im.onload = go);
+        });
+      }
+    }
+    // keep the top layer above any incoming bottom layer
+    topImg.style.zIndex = 2; scan.style.zIndex = 3;
+    show(0, 0, true);
+    F.tops.concat(F.bottoms).map(function (x) { return x.img; }).concat(Object.values(F.combos || {})).forEach(function (src) { var i = new Image(); i.src = src; });
+    $('#railTops').addEventListener('click', function (e) { var r = e.target.closest('[data-t]'); if (r) show(+r.dataset.t, cur.b); });
+    $('#railBots').addEventListener('click', function (e) { var r = e.target.closest('[data-b]'); if (r) show(cur.t, +r.dataset.b); });
+    $('#fitShuffle').addEventListener('click', function () {
+      var t, b; do { t = Math.floor(Math.random() * F.tops.length); b = Math.floor(Math.random() * F.bottoms.length); } while (t === cur.t && b === cur.b);
+      show(t, b);
+    });
+    // add the look: choose a size for each piece
+    var look = {};
+    $('#fitAdd').addEventListener('click', function () {
+      var items = [byId[F.tops[cur.t].id], byId[F.bottoms[cur.b].id]]; look = {};
+      $('#lookRows').innerHTML = items.map(function (p) {
+        return '<div class="look-line"><img src="' + p.colors[0].images[0] + '-sm.webp" alt=""><div><b>' + esc(p.name) + '</b><span class="fine">' + esc(p.colors[0].name) + ' · ' + money(p.price) + '</span>' +
+          '<div class="sizes" role="radiogroup" aria-label="Size for ' + esc(p.name) + '">' + p.sizes.map(function (z) { return '<button type="button" role="radio" aria-checked="false" data-lp="' + p.id + '" data-ls="' + z + '">' + z + '</button>'; }).join('') + '</div></div></div>';
+      }).join('');
+      $('#lookErr').textContent = ''; $('#lookDlg').showModal();
+    });
+    $('#lookRows').addEventListener('click', function (e) {
+      var b = e.target.closest('[data-ls]'); if (!b) return;
+      look[b.dataset.lp] = b.dataset.ls; $('#lookErr').textContent = '';
+      $$('[data-lp="' + b.dataset.lp + '"]', this).forEach(function (x) { x.setAttribute('aria-checked', x === b); });
+    });
+    $('#lookAdd').addEventListener('click', function () {
+      var ids = [F.tops[cur.t].id, F.bottoms[cur.b].id];
+      if (!ids.every(function (id) { return look[id]; })) { $('#lookErr').textContent = 'Pick a size for both pieces.'; return; }
+      ids.forEach(function (id) { addToBag(byId[id], 0, look[id]); });
+      toast('Added the look: ' + byId[ids[0]].name + ' + ' + byId[ids[1]].name);
+      $('#lookDlg').close();
+    });
+  })();
+
+  // ---------- card tilt + light glare (mouse only) ----------
+  if (matchMedia('(hover:hover) and (prefers-reduced-motion:no-preference)').matches) {
+    $('#grid').addEventListener('mousemove', function (e) {
+      var ph = e.target.closest('.ph'); if (!ph) return;
+      var r = ph.getBoundingClientRect(), x = (e.clientX - r.left) / r.width, y = (e.clientY - r.top) / r.height;
+      ph.style.setProperty('--ry', ((x - .5) * 7).toFixed(2) + 'deg'); ph.style.setProperty('--rx', ((.5 - y) * 7).toFixed(2) + 'deg');
+      ph.style.setProperty('--gx', (x * 100).toFixed(1) + '%'); ph.style.setProperty('--gy', (y * 100).toFixed(1) + '%');
+    });
+    $('#grid').addEventListener('mouseout', function (e) {
+      var ph = e.target.closest('.ph'); if (ph && !ph.contains(e.relatedTarget)) { ph.style.setProperty('--rx', '0deg'); ph.style.setProperty('--ry', '0deg'); }
+    });
+  }
+
+  // ---------- reveal sections as they scroll in ----------
+  document.documentElement.classList.add('js');
+  if ('IntersectionObserver' in window) {
+    var io = new IntersectionObserver(function (es) { es.forEach(function (en) { if (en.isIntersecting) { en.target.classList.add('in'); io.unobserve(en.target); } }); }, { threshold: .12 });
+    $$('.reveal').forEach(function (el) { io.observe(el); });
+  } else $$('.reveal').forEach(function (el) { el.classList.add('in'); });
+
   // ---------- deep links: #p/<id> opens that product ----------
   function route() { var m = location.hash.match(/^#p\/(.+)$/); if (m && byId[m[1]]) openProduct(m[1], 0); }
   window.addEventListener('hashchange', route); route();
