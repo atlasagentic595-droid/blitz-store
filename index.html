@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Blitz · Activewear made to move</title>
+<meta name="description" content="Blitz activewear: sports bras, leggings, tanks, shorts and layers in 50 colors. Made to move.">
+<meta name="theme-color" content="#0e0e0e">
+<meta property="og:title" content="Blitz · Activewear made to move">
+<meta property="og:description" content="Sports bras, leggings, tanks, shorts and layers in 50 colors.">
+<meta property="og:image" content="assets/p/DW346/white-0.webp">
+<link rel="icon" href="assets/brand/favicon.png">
+<link rel="apple-touch-icon" href="assets/brand/icon-180.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/store.css?v=3">
+</head>
+<body>
+<a class="skip" href="#shop">Skip to products</a>
+
+<div class="notice" role="note">The Blitz activewear collection is here. Checkout opens soon.</div>
+
+<header class="top" id="top">
+  <div class="wrap top-in">
+    <a class="logo" href="#" aria-label="Blitz home"><img src="assets/brand/blitz-black.svg" alt="" width="104" height="40"></a>
+    <nav class="cats" aria-label="Shop by category">
+      <a href="#shop" data-cat="all">Shop all</a>
+      <a href="#shop" data-cat="Bras">Bras</a>
+      <a href="#shop" data-cat="Leggings">Leggings</a>
+      <a href="#shop" data-cat="Tops">Tops</a>
+      <a href="#shop" data-cat="Shorts">Shorts</a>
+      <a href="#shop" data-cat="Jackets">Jackets</a>
+    </nav>
+    <button class="bag-btn" id="bagBtn" aria-label="Open your bag, 0 items"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 8h14l-1 12H6z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg><span class="bag-n" id="bagN">0</span></button>
+  </div>
+</header>
+
+<main>
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="hero-h">
+    <div class="wrap hero-in">
+      <div class="hero-copy">
+        <h1 class="hero-h" id="hero-h"><span>Made</span> <span>to</span> <span>move.</span></h1>
+        <p class="hero-sub">Sports bras, leggings, tanks, shorts and layers in 50 colors. Soft, sculpting fabric that stays where you put it.</p>
+        <div class="hero-ctas">
+          <a class="btn btn-ink" href="#shop">Shop the collection</a>
+          <a class="link" href="#shop" data-cat="Bras">Shop bras</a>
+        </div>
+      </div>
+      <div class="hero-media">
+        <img class="hero-vid" src="assets/p/DW346/white-1.webp" alt="A model wearing the Banded Racer Bra in white with a black Blitz band" width="800" height="732" fetchpriority="high">
+        <a class="hero-tag" href="#p/banded-racer-bra"><b>Banded Racer Bra</b><span>$44 · 2 colors</span></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CATEGORIES -->
+  <section class="wrap cat-sec" aria-label="Categories">
+    <div class="cat-row" id="catRow"></div>
+  </section>
+
+  <!-- SHOP -->
+  <section class="wrap shop" id="shop" aria-labelledby="shop-h">
+    <div class="shop-head">
+      <h2 class="h2" id="shop-h">The collection</h2>
+      <div class="filters" role="tablist" aria-label="Filter by category" id="filters"></div>
+    </div>
+    <p class="count" id="count" aria-live="polite"></p>
+    <div class="grid" id="grid"></div>
+  </section>
+
+  <!-- PACKAGING / STORY -->
+  <section class="story">
+    <div class="wrap story-in">
+      <img src="assets/brand/packaging-black.webp" alt="Blitz orders arrive in a matte black mailer with a glossy BLITZ logo" loading="lazy" width="1400" height="1353">
+      <div>
+        <h2 class="h2">Every order ships in black.</h2>
+        <p>Fabric built for training: 78–80% nylon with 20–22% spandex, so it stretches with you and holds its shape wash after wash. It arrives folded in a matte black Blitz mailer, ready to wear.</p>
+        <a class="btn btn-light" href="#shop">Find your fit</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-in">
+    <img src="assets/brand/blitz-white.svg" alt="Blitz" width="120" height="46">
+    <p>Activewear made to move.</p>
+    <nav aria-label="Footer"><a href="#shop">Shop</a><a href="#" data-open="sizes">Size guide</a><a href="#" data-open="help">Shipping &amp; returns</a></nav>
+    <small>© <span id="yr">2026</span> Blitz</small>
+  </div>
+</footer>
+
+<!-- PRODUCT -->
+<dialog class="pdp" id="pdp" aria-labelledby="pdpName">
+  <button class="x" type="button" data-close aria-label="Close">✕</button>
+  <div class="pdp-in">
+    <div class="gallery">
+      <div class="main-img"><img id="pdpImg" alt=""></div>
+      <div class="thumbs" id="pdpThumbs"></div>
+    </div>
+    <div class="info">
+      <p class="crumb" id="pdpCat"></p>
+      <h2 class="pdp-name" id="pdpName"></h2>
+      <p class="pdp-price" id="pdpPrice"></p>
+      <p class="opt-label">Color: <b id="pdpColor"></b></p>
+      <div class="swatches" id="pdpSwatches" role="radiogroup" aria-label="Color"></div>
+      <div class="opt-row"><p class="opt-label">Size</p><button class="link sm" type="button" data-open="sizes">Size guide</button></div>
+      <div class="sizes" id="pdpSizes" role="radiogroup" aria-label="Size"></div>
+      <p class="err" id="pdpErr" role="alert"></p>
+      <button class="btn btn-pink add" id="pdpAdd" type="button">Add to bag</button>
+      <p class="blurb" id="pdpBlurb"></p>
+      <details open><summary>Fabric &amp; fit</summary><ul id="pdpSpecs"></ul></details>
+      <details><summary>Care</summary><p>Machine wash cold with like colors. Don't use fabric softener. Hang to dry.</p></details>
+      <div class="pdp-video" id="pdpVideoWrap"><video id="pdpVideo" muted loop playsinline preload="none"></video><span>See it move</span></div>
+    </div>
+  </div>
+</dialog>
+
+<!-- BAG -->
+<dialog class="bag" id="bag" aria-labelledby="bagH">
+  <div class="bag-in">
+    <div class="bag-top"><h2 id="bagH">Your bag</h2><button class="x" type="button" data-close aria-label="Close">✕</button></div>
+    <div class="bag-items" id="bagItems"></div>
+    <div class="bag-foot">
+      <div class="sub"><span>Subtotal</span><b id="bagSub">$0</b></div>
+      <button class="btn btn-pink" type="button" id="checkout" disabled>Checkout opens soon</button>
+      <p class="fine">Your bag is saved on this device. Shipping is worked out at checkout.</p>
+    </div>
+  </div>
+</dialog>
+
+<!-- INFO -->
+<dialog class="info-dlg" id="sizes" aria-labelledby="sizesH">
+  <button class="x" type="button" data-close aria-label="Close">✕</button>
+  <h2 id="sizesH">Size guide</h2>
+  <p>Our pieces come in letter sizes or US number sizes. Use this to compare. If you're between sizes, size up for comfort or down for compression.</p>
+  <table>
+    <thead><tr><th>Letter</th><th>Number</th><th>Bust (in)</th><th>Waist (in)</th><th>Hips (in)</th></tr></thead>
+    <tbody>
+      <tr><td>S</td><td>4</td><td>32–33</td><td>25–26</td><td>35–36</td></tr>
+      <tr><td>M</td><td>6–8</td><td>34–35</td><td>27–28</td><td>37–38</td></tr>
+      <tr><td>L</td><td>10</td><td>36–37</td><td>29–30</td><td>39–40</td></tr>
+      <tr><td>XL</td><td>12</td><td>38–40</td><td>31–33</td><td>41–43</td></tr>
+    </tbody>
+  </table>
+  <p class="fine">General guide. Each product's exact measurements are coming soon.</p>
+</dialog>
+<dialog class="info-dlg" id="help" aria-labelledby="helpH">
+  <button class="x" type="button" data-close aria-label="Close">✕</button>
+  <h2 id="helpH">Shipping &amp; returns</h2>
+  <p>Checkout is opening soon. Shipping times, costs and our return policy will be listed here before the first order ships.</p>
+</dialog>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="data/catalog.js?v=6"></script>
+<script src="js/store.js?v=3"></script>
+</body>
+</html>

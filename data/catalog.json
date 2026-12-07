@@ -1,0 +1,770 @@
+{
+ "currency": "USD",
+ "pricesAreSuggestions": true,
+ "products": [
+  {
+   "id": "everyday-bra",
+   "style": "AG001",
+   "name": "Everyday Bra",
+   "category": "Bras",
+   "price": 44,
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL"
+   ],
+   "fabric": "78% nylon, 22% spandex",
+   "weight": "200 g/m\u00b2",
+   "colors": [
+    {
+     "name": "Wild Berry",
+     "hex": "#a3175f",
+     "images": [
+      "assets/p/AG001/wild-berry-0",
+      "assets/p/AG001/wild-berry-1",
+      "assets/p/AG001/wild-berry-2",
+      "assets/p/AG001/wild-berry-3",
+      "assets/p/AG001/wild-berry-4"
+     ]
+    },
+    {
+     "name": "Neon Pink",
+     "hex": "#ff5fae",
+     "images": [
+      "assets/p/AG001/neon-pink-0",
+      "assets/p/AG001/neon-pink-1",
+      "assets/p/AG001/neon-pink-2",
+      "assets/p/AG001/neon-pink-3",
+      "assets/p/AG001/neon-pink-4"
+     ]
+    },
+    {
+     "name": "Bluefin Blue",
+     "hex": "#1f7f95",
+     "images": [
+      "assets/p/AG001/bluefin-blue-0",
+      "assets/p/AG001/bluefin-blue-1",
+      "assets/p/AG001/bluefin-blue-2",
+      "assets/p/AG001/bluefin-blue-3",
+      "assets/p/AG001/bluefin-blue-4"
+     ]
+    },
+    {
+     "name": "Black",
+     "hex": "#141414",
+     "images": [
+      "assets/p/AG001/black-0",
+      "assets/p/AG001/black-1",
+      "assets/p/AG001/black-2",
+      "assets/p/AG001/black-3",
+      "assets/p/AG001/black-4"
+     ]
+    },
+    {
+     "name": "Sweet Pink",
+     "hex": "#f2c3e6",
+     "images": [
+      "assets/p/AG001/sweet-pink-0",
+      "assets/p/AG001/sweet-pink-1",
+      "assets/p/AG001/sweet-pink-2",
+      "assets/p/AG001/sweet-pink-3",
+      "assets/p/AG001/sweet-pink-4"
+     ]
+    }
+   ],
+   "video": null,
+   "blurb": "A smooth V-neck longline bra with a soft, buttery feel. Light support for lifting, yoga and everything in between."
+  },
+  {
+   "id": "one-shoulder-strap-bra",
+   "style": "DWX008",
+   "name": "One-Shoulder Strap Bra",
+   "category": "Bras",
+   "price": 46,
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL"
+   ],
+   "fabric": "79% nylon, 21% spandex",
+   "weight": "230 g/m\u00b2",
+   "colors": [
+    {
+     "name": "Dragon Fruit Pink",
+     "hex": "#f0187f",
+     "images": [
+      "assets/p/DWX008/dragon-fruit-pink-0",
+      "assets/p/DWX008/dragon-fruit-pink-1",
+      "assets/p/DWX008/dragon-fruit-pink-2",
+      "assets/p/DWX008/dragon-fruit-pink-3",
+      "assets/p/DWX008/dragon-fruit-pink-4"
+     ]
+    },
+    {
+     "name": "Haze Blue",
+     "hex": "#9fb2d9",
+     "images": [
+      "assets/p/DWX008/haze-blue-0",
+      "assets/p/DWX008/haze-blue-1",
+      "assets/p/DWX008/haze-blue-2",
+      "assets/p/DWX008/haze-blue-3",
+      "assets/p/DWX008/haze-blue-4"
+     ]
+    },
+    {
+     "name": "Black",
+     "hex": "#141414",
+     "images": [
+      "assets/p/DWX008/black-0",
+      "assets/p/DWX008/black-1",
+      "assets/p/DWX008/black-2",
+      "assets/p/DWX008/black-3",
+      "assets/p/DWX008/black-4"
+     ]
+    }
+   ],
+   "video": null,
+   "blurb": "An asymmetric one-shoulder bra with a strappy open back. Made to be seen, built to train."
+  },
+  {
+   "id": "cropped-zip-long-sleeve",
+   "style": "DCX011",
+   "name": "Cropped Zip Long Sleeve",
+   "category": "Tops",
+   "price": 58,
+   "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL"
+   ],
+   "fabric": "79% nylon, 21% spandex",
+   "weight": "230 g/m\u00b2",
+   "colors": [
+    {
+     "name": "Badge Blue",
+     "hex": "#1e2b4a",
+     "images": [
+      "assets/p/DCX011/badge-blue-0",
+      "assets/p/DCX011/badge-blue-1",
+      "assets/p/DCX011/badge-blue-2",
+      "assets/p/DCX011/badge-blue-3",
+      "assets/p/DCX011/badge-blue-4"
+     ]
+    },
+    {
+     "name": "Dark Coffee Brown",
+     "hex": "#6b4632",
+     "images": [
+      "assets/p/DCX011/dark-coffee-brown-0",
+      "assets/p/DCX011/dark-coffee-brown-1",
+      "assets/p/DCX011/dark-coffee-brown-2",
+      "assets/p/DCX011/dark-coffee-brown-3",
+      "assets/p/DCX011/dark-coffee-brown-4"
+     ]
+    },
+    {
+     "name": "Black",
+     "hex": "#141414",
+     "images": [
+      "assets/p/DCX011/black-0",
+      "assets/p/DCX011/black-1",
+      "assets/p/DCX011/black-2",
+      "assets/p/DCX011/black-3",
+      "assets/p/DCX011/black-4"
+     ]
+    }
+   ],
+   "video": null,
+   "blurb": "A fitted cropped long sleeve with a full-length zip and thumbholes. Layer it over a bra or wear it on its own."
+  },
+  {
+   "id": "high-rise-ankle-legging",
+   "style": "D19037",
+   "name": "High-Rise Ankle Legging",
+   "category": "Leggings",
+   "price": 64,
+   "sizes": [
+    "4",
+    "6",
+    "8"
+   ],
+   "fabric": "80% nylon, 20% spandex",
+   "weight": "210 g/m\u00b2",
+   "colors": [
+    {
+     "name": "Pure Blue Black",
+     "hex": "#2b2f36",
+     "images": [
+      "assets/p/D19037/pure-blue-black-0",
+      "assets/p/D19037/pure-blue-black-1",
+      "assets/p/D19037/pure-blue-black-2",
+      "assets/p/D19037/pure-blue-black-3",
+      "assets/p/D19037/pure-blue-black-4"
+     ]
+    },
+    {
+     "name": "Pale Lotus Grey",
+     "hex": "#d9c3c0",
+     "images": [
+      "assets/p/D19037/pale-lotus-grey-0",
+      "assets/p/D19037/pale-lotus-grey-1",
+      "assets/p/D19037/pale-lotus-grey-2",
+      "assets/p/D19037/pale-lotus-grey-3"
+     ]
+    },
+    {
+     "name": "Moss Green",
+     "hex": "#6b7559",
+     "images": [
+      "assets/p/D19037/moss-green-0",
+      "assets/p/D19037/moss-green-1",
+      "assets/p/D19037/moss-green-2",
+      "assets/p/D19037/moss-green-3",
+      "assets/p/D19037/moss-green-4"
+     ]
+    }
+   ],
+   "video": null,
+   "blurb": "A high-rise, ankle-length legging with a smooth, second-skin feel and a waistband that stays put."
+  },
+  {
+   "id": "sculpt-ankle-legging",
+   "style": "D19108",
+   "name": "Sculpt Ankle Legging",
+   "category": "Leggings",
+   "price": 62,
+   "sizes": [
+    "8",
+    "10",
+    "12"
+   ],
+   "fabric": "80% nylon, 20% spandex",
+   "weight": "210 g/m\u00b2",
+   "colors": [
+    {
+     "name": "Sea Green",
+     "hex": "#5fae95",
+     "images": [
+      "assets/p/D19108/sea-green-0",
+      "assets/p/D19108/sea-green-1"
+     ]
+    },
+    {
+     "name": "Dusty Purple",
+     "hex": "#9a93e0",
+     "images": [
+      "assets/p/D19108/dusty-purple-0"
+     ]
+    },
+    {
+     "name": "Cement Blue",
+     "hex": "#8fa6c4",
+     "images": [
+      "assets/p/D19108/cement-blue-0",
+      "assets/p/D19108/cement-blue-1"
+     ]
+    }
+   ],
+   "video": null,
+   "blurb": "A high-waisted, ankle-length legging cut for a sculpted fit through the hips and legs."
+  },
+  {
+   "id": "open-back-breeze-tank",
+   "style": "DT050",
+   "name": "Open-Back Breeze Tank",
+   "category": "Tops",
+   "price": 36,
+   "sizes": [
+    "4",
+    "6",
+    "8",
+    "10",
+    "12"
+   ],
+   "fabric": "75% nylon, 25% spandex",
+   "weight": "130 g/m\u00b2",
+   "colors": [
+    {
+     "name": "Ink Jade Green",
+     "hex": "#6f8a3a",
+     "images": [
+      "assets/p/DT050/ink-jade-green-0",
+      "assets/p/DT050/ink-jade-green-1",
+      "assets/p/DT050/ink-jade-green-2",
+      "assets/p/DT050/ink-jade-green-3"
+     ]
+    },
+    {
+     "name": "Frosted Cyan",
+     "hex": "#8fb3bf",
+     "images": [
+      "assets/p/DT050/frosted-cyan-0",
+      "assets/p/DT050/frosted-cyan-1",
+      "assets/p/DT050/frosted-cyan-2",
+      "assets/p/DT050/frosted-cyan-3"
+     ]
+    },
+    {
+     "name": "Shimmer Blue",
+     "hex": "#b9d3f0",
+     "images": [
+      "assets/p/DT050/shimmer-blue-0",
+      "assets/p/DT050/shimmer-blue-1",
+      "assets/p/DT050/shimmer-blue-2"
+     ]
+    },
+    {
+     "name": "Shimmer Purple",
+     "hex": "#c9a6d6",
+     "images": [
+      "assets/p/DT050/shimmer-purple-0",
+      "assets/p/DT050/shimmer-purple-1",
+      "assets/p/DT050/shimmer-purple-2"
+     ]
+    }
+   ],
+   "video": null,
+   "blurb": "A light, relaxed tank with an open back panel. Our lightest fabric, for hot days and hard sessions."
+  },
+  {
+   "id": "racerback-crop-tank",
+   "style": "DT169",
+   "name": "Racerback Crop Tank",
+   "category": "Tops",
+   "price": 38,
+   "sizes": [
+    "4",
+    "6",
+    "8",
+    "10",
+    "12"
+   ],
+   "fabric": "80% nylon, 20% spandex",
+   "weight": "220 g/m\u00b2",
+   "colors": [
+    {
+     "name": "Water Blue Grey",
+     "hex": "#8fb3cf",
+     "images": [
+      "assets/p/DT169/water-blue-grey-0",
+      "assets/p/DT169/water-blue-grey-1",
+      "assets/p/DT169/water-blue-grey-2",
+      "assets/p/DT169/water-blue-grey-3",
+      "assets/p/DT169/water-blue-grey-4"
+     ]
+    },
+    {
+     "name": "Taro Purple",
+     "hex": "#b48bd0",
+     "images": [
+      "assets/p/DT169/taro-purple-0",
+      "assets/p/DT169/taro-purple-1",
+      "assets/p/DT169/taro-purple-2",
+      "assets/p/DT169/taro-purple-3",
+      "assets/p/DT169/taro-purple-4"
+     ]
+    },
+    {
+     "name": "Brick Red",
+     "hex": "#b5401f",
+     "images": [
+      "assets/p/DT169/brick-red-0",
+      "assets/p/DT169/brick-red-1",
+      "assets/p/DT169/brick-red-2"
+     ]
+    },
+    {
+     "name": "White",
+     "hex": "#f4f2ee",
+     "images": [
+      "assets/p/DT169/white-0",
+      "assets/p/DT169/white-1",
+      "assets/p/DT169/white-2"
+     ]
+    },
+    {
+     "name": "Black",
+     "hex": "#141414",
+     "images": [
+      "assets/p/DT169/black-0",
+      "assets/p/DT169/black-1"
+     ]
+    }
+   ],
+   "video": null,
+   "blurb": "A cropped racerback tank with a high neck. Clean lines, full range of motion."
+  },
+  {
+   "id": "crossback-sports-bra",
+   "style": "DW002",
+   "name": "Crossback Sports Bra",
+   "category": "Bras",
+   "price": 42,
+   "sizes": [
+    "4",
+    "6",
+    "8"
+   ],
+   "fabric": "80% nylon, 20% spandex",
+   "weight": "210 g/m\u00b2",
+   "colors": [
+    {
+     "name": "Vivid Magenta",
+     "hex": "#e0186e",
+     "images": [
+      "assets/p/DW002/vivid-magenta-0",
+      "assets/p/DW002/vivid-magenta-1",
+      "assets/p/DW002/vivid-magenta-2"
+     ]
+    },
+    {
+     "name": "Black",
+     "hex": "#141414",
+     "images": [
+      "assets/p/DW002/black-0",
+      "assets/p/DW002/black-1",
+      "assets/p/DW002/black-2"
+     ]
+    },
+    {
+     "name": "Teal",
+     "hex": "#2e7d7d",
+     "images": [
+      "assets/p/DW002/teal-0",
+      "assets/p/DW002/teal-1",
+      "assets/p/DW002/teal-2"
+     ]
+    },
+    {
+     "name": "Cool Blue",
+     "hex": "#86d0ec",
+     "images": [
+      "assets/p/DW002/cool-blue-0",
+      "assets/p/DW002/cool-blue-1",
+      "assets/p/DW002/cool-blue-2"
+     ]
+    },
+    {
+     "name": "Azure Blue",
+     "hex": "#3a45b8",
+     "images": [
+      "assets/p/DW002/azure-blue-0",
+      "assets/p/DW002/azure-blue-1",
+      "assets/p/DW002/azure-blue-2",
+      "assets/p/DW002/azure-blue-3"
+     ]
+    }
+   ],
+   "video": null,
+   "blurb": "A scoop-neck bra with crisscross straps in the back for extra hold."
+  },
+  {
+   "id": "banded-racer-bra",
+   "style": "DW346",
+   "name": "Banded Racer Bra",
+   "category": "Bras",
+   "price": 44,
+   "sizes": [
+    "10",
+    "12"
+   ],
+   "fabric": "80% nylon, 20% spandex",
+   "weight": "270 g/m\u00b2",
+   "colors": [
+    {
+     "name": "White",
+     "hex": "#f4f2ee",
+     "images": [
+      "assets/p/DW346/white-0",
+      "assets/p/DW346/white-1",
+      "assets/p/DW346/white-2",
+      "assets/p/DW346/white-3",
+      "assets/p/DW346/white-4"
+     ]
+    },
+    {
+     "name": "Black",
+     "hex": "#141414",
+     "images": [
+      "assets/p/DW346/black-0",
+      "assets/p/DW346/black-1",
+      "assets/p/DW346/black-2",
+      "assets/p/DW346/black-3",
+      "assets/p/DW346/black-4"
+     ]
+    }
+   ],
+   "video": null,
+   "blurb": "Our most supportive bra: a racerback with a wide contrast band and a thicker 270 g fabric."
+  },
+  {
+   "id": "studio-zip-jacket",
+   "style": "S2088",
+   "name": "Studio Zip Jacket",
+   "category": "Jackets",
+   "price": 88,
+   "sizes": [
+    "4",
+    "6",
+    "8",
+    "10"
+   ],
+   "fabric": "80% nylon, 20% spandex",
+   "weight": "210 g/m\u00b2",
+   "colors": [
+    {
+     "name": "Pearl White",
+     "hex": "#efece4",
+     "images": [
+      "assets/p/S2088/pearl-white-0",
+      "assets/p/S2088/pearl-white-1",
+      "assets/p/S2088/pearl-white-2",
+      "assets/p/S2088/pearl-white-3"
+     ]
+    },
+    {
+     "name": "Belgian Blue",
+     "hex": "#6f8ea8",
+     "images": [
+      "assets/p/S2088/belgian-blue-0",
+      "assets/p/S2088/belgian-blue-1",
+      "assets/p/S2088/belgian-blue-2"
+     ]
+    },
+    {
+     "name": "Black",
+     "hex": "#141414",
+     "images": [
+      "assets/p/S2088/black-0",
+      "assets/p/S2088/black-1",
+      "assets/p/S2088/black-2"
+     ]
+    },
+    {
+     "name": "Nomad Grey",
+     "hex": "#7a7268",
+     "images": [
+      "assets/p/S2088/nomad-grey-0",
+      "assets/p/S2088/nomad-grey-1",
+      "assets/p/S2088/nomad-grey-2"
+     ]
+    }
+   ],
+   "video": null,
+   "blurb": "A fitted, hooded zip jacket with thumbholes and zip pockets. Warm-up to walk home."
+  },
+  {
+   "id": "high-rise-bike-short",
+   "style": "S2037",
+   "name": "High-Rise Bike Short",
+   "category": "Shorts",
+   "price": 38,
+   "sizes": [
+    "4",
+    "6",
+    "8",
+    "10",
+    "12"
+   ],
+   "fabric": "80% nylon, 20% spandex",
+   "weight": "210 g/m\u00b2",
+   "colors": [
+    {
+     "name": "Sinatra Blue",
+     "hex": "#6fb1ea",
+     "images": [
+      "assets/p/S2037/sinatra-blue-0",
+      "assets/p/S2037/sinatra-blue-1",
+      "assets/p/S2037/sinatra-blue-2",
+      "assets/p/S2037/sinatra-blue-3",
+      "assets/p/S2037/sinatra-blue-4"
+     ]
+    },
+    {
+     "name": "Moss Green",
+     "hex": "#6b6a4c",
+     "images": [
+      "assets/p/S2037/moss-green-0",
+      "assets/p/S2037/moss-green-1",
+      "assets/p/S2037/moss-green-2",
+      "assets/p/S2037/moss-green-3",
+      "assets/p/S2037/moss-green-4"
+     ]
+    },
+    {
+     "name": "Pottery Grey",
+     "hex": "#a39582",
+     "images": [
+      "assets/p/S2037/pottery-grey-0",
+      "assets/p/S2037/pottery-grey-1",
+      "assets/p/S2037/pottery-grey-2",
+      "assets/p/S2037/pottery-grey-3",
+      "assets/p/S2037/pottery-grey-4"
+     ]
+    },
+    {
+     "name": "Graphite Grey",
+     "hex": "#3a3d3b",
+     "images": [
+      "assets/p/S2037/graphite-grey-0",
+      "assets/p/S2037/graphite-grey-1",
+      "assets/p/S2037/graphite-grey-2",
+      "assets/p/S2037/graphite-grey-3"
+     ]
+    },
+    {
+     "name": "Black",
+     "hex": "#141414",
+     "images": [
+      "assets/p/S2037/black-0",
+      "assets/p/S2037/black-1",
+      "assets/p/S2037/black-2"
+     ]
+    }
+   ],
+   "video": null,
+   "blurb": "A high-rise bike short with a wide, smoothing waistband. No riding up, no digging in."
+  },
+  {
+   "id": "contrast-trim-crop-tank",
+   "style": "D25055",
+   "name": "Contrast Trim Crop Tank",
+   "category": "Tops",
+   "price": 40,
+   "sizes": [
+    "4",
+    "6",
+    "8",
+    "10"
+   ],
+   "fabric": "79% nylon, 21% spandex",
+   "weight": "230 g/m\u00b2",
+   "colors": [
+    {
+     "name": "White / Black",
+     "hex": "#f4f2ee",
+     "images": [
+      "assets/p/D25055/white-black-0",
+      "assets/p/D25055/white-black-1",
+      "assets/p/D25055/white-black-2",
+      "assets/p/D25055/white-black-3"
+     ]
+    },
+    {
+     "name": "Black / White",
+     "hex": "#141414",
+     "images": [
+      "assets/p/D25055/black-white-0",
+      "assets/p/D25055/black-white-1",
+      "assets/p/D25055/black-white-2",
+      "assets/p/D25055/black-white-3",
+      "assets/p/D25055/black-white-4"
+     ]
+    },
+    {
+     "name": "Roasted Brown / White",
+     "hex": "#6e4430",
+     "images": [
+      "assets/p/D25055/roasted-brown-white-0",
+      "assets/p/D25055/roasted-brown-white-1",
+      "assets/p/D25055/roasted-brown-white-2",
+      "assets/p/D25055/roasted-brown-white-3"
+     ]
+    },
+    {
+     "name": "Sinatra Blue / White",
+     "hex": "#7fb6ea",
+     "images": [
+      "assets/p/D25055/sinatra-blue-white-0",
+      "assets/p/D25055/sinatra-blue-white-1",
+      "assets/p/D25055/sinatra-blue-white-2",
+      "assets/p/D25055/sinatra-blue-white-3"
+     ]
+    }
+   ],
+   "video": null,
+   "blurb": "A cropped racer tank with contrast piping around the neck and arms."
+  },
+  {
+   "id": "crossover-waist-short",
+   "style": "DDK017",
+   "name": "Crossover Waist Short",
+   "category": "Shorts",
+   "price": 40,
+   "sizes": [
+    "S",
+    "M"
+   ],
+   "fabric": "80% nylon, 20% spandex",
+   "weight": "210 g/m\u00b2",
+   "colors": [
+    {
+     "name": "Sakura Pink",
+     "hex": "#f47aa6",
+     "images": [
+      "assets/p/DDK017/sakura-pink-0",
+      "assets/p/DDK017/sakura-pink-1",
+      "assets/p/DDK017/sakura-pink-2",
+      "assets/p/DDK017/sakura-pink-3",
+      "assets/p/DDK017/sakura-pink-4"
+     ]
+    },
+    {
+     "name": "Black",
+     "hex": "#141414",
+     "images": [
+      "assets/p/DDK017/black-0",
+      "assets/p/DDK017/black-1",
+      "assets/p/DDK017/black-2",
+      "assets/p/DDK017/black-3",
+      "assets/p/DDK017/black-4"
+     ]
+    }
+   ],
+   "video": null,
+   "blurb": "A bike short with a crossover V waistband and contrast trim that sits right where you want it."
+  },
+  {
+   "id": "contrast-scoop-tank",
+   "style": "DBX019",
+   "name": "Contrast Scoop Tank",
+   "category": "Tops",
+   "price": 40,
+   "sizes": [
+    "L",
+    "XL"
+   ],
+   "fabric": "80% nylon, 20% spandex",
+   "weight": "210 g/m\u00b2",
+   "colors": [
+    {
+     "name": "Sakura Pink",
+     "hex": "#f47aa6",
+     "images": [
+      "assets/p/DBX019/sakura-pink-0",
+      "assets/p/DBX019/sakura-pink-1",
+      "assets/p/DBX019/sakura-pink-2",
+      "assets/p/DBX019/sakura-pink-3",
+      "assets/p/DBX019/sakura-pink-4"
+     ]
+    },
+    {
+     "name": "Black",
+     "hex": "#141414",
+     "images": [
+      "assets/p/DBX019/black-0",
+      "assets/p/DBX019/black-1",
+      "assets/p/DBX019/black-2",
+      "assets/p/DBX019/black-3",
+      "assets/p/DBX019/black-4"
+     ]
+    }
+   ],
+   "video": null,
+   "blurb": "A long, fitted scoop-neck tank with contrast trim. Pairs with the Crossover Waist Short."
+  }
+ ]
+}
