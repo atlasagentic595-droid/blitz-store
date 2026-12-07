@@ -8,13 +8,13 @@
 <meta name="theme-color" content="#0e0e0e">
 <meta property="og:title" content="Blitz · Activewear made to move">
 <meta property="og:description" content="Sports bras, leggings, tanks, shorts and layers in 50 colors.">
-<meta property="og:image" content="assets/p/DW346/white-0.webp">
+<meta property="og:image" content="assets/look/hero-sm.webp">
 <link rel="icon" href="assets/brand/favicon.png">
 <link rel="apple-touch-icon" href="assets/brand/icon-180.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/store.css?v=3">
+<link rel="stylesheet" href="css/store.css?v=4">
 </head>
 <body>
 <a class="skip" href="#shop">Skip to products</a>
@@ -39,21 +39,29 @@
 <main>
   <!-- HERO -->
   <section class="hero" aria-labelledby="hero-h">
-    <div class="wrap hero-in">
-      <div class="hero-copy">
-        <h1 class="hero-h" id="hero-h"><span>Made</span> <span>to</span> <span>move.</span></h1>
-        <p class="hero-sub">Sports bras, leggings, tanks, shorts and layers in 50 colors. Soft, sculpting fabric that stays where you put it.</p>
-        <div class="hero-ctas">
-          <a class="btn btn-ink" href="#shop">Shop the collection</a>
-          <a class="link" href="#shop" data-cat="Bras">Shop bras</a>
-        </div>
+    <div class="stage" id="stage">
+      <div class="stage-in">
+        <img class="stage-img" id="stageImg" src="assets/look/hero.webp" srcset="assets/look/hero-sm.webp 1200w, assets/look/hero.webp 2400w" sizes="100vw" alt="Three athletes in Blitz activewear: a black crop tank and bike shorts, a white banded racer bra and leggings, and a pink one-shoulder bra" width="2400" height="1340" fetchpriority="high">
+        <div class="sky" aria-hidden="true"></div>
+        <div class="hotspots" id="hotspots"></div>
       </div>
-      <div class="hero-media">
-        <img class="hero-vid" src="assets/p/DW346/white-1.webp" alt="A model wearing the Banded Racer Bra in white with a black Blitz band" width="800" height="732" fetchpriority="high">
-        <a class="hero-tag" href="#p/banded-racer-bra"><b>Banded Racer Bra</b><span>$44 · 2 colors</span></a>
+    </div>
+    <div class="hero-copy">
+      <div class="wrap">
+        <div class="hero-box">
+          <p class="eyebrow">The first Blitz collection</p>
+          <h1 class="hero-h" id="hero-h"><span>Made</span> <span>to</span> <span>move.</span></h1>
+          <p class="hero-sub">Sports bras, leggings, tanks, shorts and layers in 50 colors. Soft, sculpting fabric that stays where you put it.</p>
+          <div class="hero-ctas">
+            <a class="btn btn-ink" href="#shop">Shop the collection</a>
+            <span class="hint"><i aria-hidden="true"></i>Tap a dot to shop the look</span>
+          </div>
+        </div>
       </div>
     </div>
   </section>
+
+  <div class="ticker" aria-hidden="true"><div class="ticker-in"><span>Made to move</span><span>14 styles</span><span>50 colors</span><span>Nylon + spandex stretch</span><span>Ships in black</span><span>Made to move</span><span>14 styles</span><span>50 colors</span><span>Nylon + spandex stretch</span><span>Ships in black</span></div></div>
 
   <!-- CATEGORIES -->
   <section class="wrap cat-sec" aria-label="Categories">
@@ -68,6 +76,24 @@
     </div>
     <p class="count" id="count" aria-live="polite"></p>
     <div class="grid" id="grid"></div>
+  </section>
+
+  <!-- LOOKBOOK -->
+  <section class="wrap looks" aria-labelledby="looks-h">
+    <div class="looks-head">
+      <h2 class="h2" id="looks-h">Out in it.</h2>
+      <p>Track mornings, kettlebell sets, the walk home. Tap a piece to shop it.</p>
+    </div>
+    <div class="look-row">
+      <figure class="look">
+        <img src="assets/look/look-track.webp" srcset="assets/look/look-track-sm.webp 800w, assets/look/look-track.webp 1400w" sizes="(max-width:820px) 100vw, 50vw" alt="Two runners on a track in the navy Cropped Zip Long Sleeve and the brick red Racerback Crop Tank" loading="lazy" width="1400" height="1867">
+        <figcaption><a class="chip" href="#p/cropped-zip-long-sleeve">Cropped Zip Long Sleeve <b>$58</b></a><a class="chip" href="#p/racerback-crop-tank">Racerback Crop Tank <b>$38</b></a></figcaption>
+      </figure>
+      <figure class="look">
+        <img src="assets/look/look-gym.webp" srcset="assets/look/look-gym-sm.webp 800w, assets/look/look-gym.webp 1400w" sizes="(max-width:820px) 100vw, 50vw" alt="A goblet squat in the black Crossback Sports Bra while a friend in the olive Open Back Breeze Tank cheers her on" loading="lazy" width="1400" height="1867">
+        <figcaption><a class="chip" href="#p/crossback-sports-bra">Crossback Sports Bra <b>$42</b></a><a class="chip" href="#p/open-back-breeze-tank">Open Back Breeze Tank <b>$36</b></a></figcaption>
+      </figure>
+    </div>
   </section>
 
   <!-- PACKAGING / STORY -->
@@ -155,7 +181,7 @@
 
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-<script src="data/catalog.js?v=6"></script>
-<script src="js/store.js?v=3"></script>
+<script src="data/catalog.js?v=7"></script>
+<script src="js/store.js?v=4"></script>
 </body>
 </html>

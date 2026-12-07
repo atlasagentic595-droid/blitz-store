@@ -13,9 +13,9 @@
   function toast(t) { var el = $('#toast'); el.textContent = t; el.classList.add('on'); clearTimeout(el._t); el._t = setTimeout(function () { el.classList.remove('on'); }, 2200); }
 
   // ---------- categories ----------
-  var CAT_IMG = { Bras: ['AG001', 0], Leggings: ['D19037', 2], Tops: ['DT169', 0], Shorts: ['S2037', 0], Jackets: ['S2088', 0] };
+  var CAT_IMG = { Bras: 'AG001', Leggings: 'D19037', Tops: 'DT169', Shorts: 'S2037', Jackets: 'S2088' };
   $('#catRow').innerHTML = CATS.map(function (c) {
-    var p = P.filter(function (x) { return x.style === CAT_IMG[c][0]; })[0], img = p.colors[CAT_IMG[c][1]].images[0];
+    var p = P.filter(function (x) { return x.style === CAT_IMG[c]; })[0], img = p.colors[0].images[0];
     return '<a class="cat" href="#shop" data-cat="' + c + '"><img src="' + img + '-sm.webp" alt="" loading="lazy"><span>' + c + '</span></a>';
   }).join('');
 
@@ -32,7 +32,7 @@
     return '<article class="card" data-id="' + p.id + '" tabindex="0" aria-label="' + esc(p.name) + ', ' + money(p.price) + '">' +
       '<div class="ph"><img class="a" src="' + imgs[0] + '-sm.webp" alt="' + esc(p.name + ' in ' + c.name) + '" loading="lazy">' +
       (imgs[1] ? '<img class="b" src="' + imgs[1] + '-sm.webp" alt="" loading="lazy">' : '') +
-      '<button class="quick" type="button" tabindex="-1">Quick view</button></div>' +
+      '<div class="qa"><span>Quick add</span>' + p.sizes.map(function (z) { return '<button type="button" data-qa="' + z + '" aria-label="Add size ' + z + ' to bag">' + z + '</button>'; }).join('') + '</div></div>' +
       '<div class="meta"><div><h3>' + esc(p.name) + '</h3><p class="sub">' + p.colors.length + ' color' + (p.colors.length > 1 ? 's' : '') + '</p></div><span class="pr">' + money(p.price) + '</span></div>' +
       '<div class="dots">' + dots + '</div></article>';
   }
@@ -50,7 +50,8 @@
   });
   $('#grid').addEventListener('click', function (e) {
     var cardEl = e.target.closest('.card'); if (!cardEl) return;
-    var p = byId[cardEl.dataset.id], dot = e.target.closest('[data-dot]');
+    var p = byId[cardEl.dataset.id], dot = e.target.closest('[data-dot]'), qa = e.target.closest('[data-qa]');
+    if (qa) { e.stopPropagation(); addToBag(p, +(cardEl.dataset.color || 0), qa.dataset.qa); return; }
     if (dot) {
       e.stopPropagation();
       var c = p.colors[+dot.dataset.dot];
@@ -175,7 +176,37 @@
     d.addEventListener('click', function (e) { if (e.target === d) d.close(); });
     $$('[data-close]', d).forEach(function (b) { b.addEventListener('click', function () { d.close(); }); });
   });
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest('a[href^="#p/"]'); if (!a) return;
+    var id = a.getAttribute('href').slice(3); if (!byId[id]) return;
+    e.preventDefault(); openProduct(id, 0);
+  });
   document.addEventListener('click', function (e) { var o = e.target.closest('[data-open]'); if (o) { e.preventDefault(); $('#' + o.dataset.open).showModal(); } });
+
+  // ---------- hero: shop-the-look dots, placed on the photo as it is cropped ----------
+  var SPOTS = [
+    { id: 'contrast-trim-crop-tank', x: .528, y: .44 },
+    { id: 'high-rise-bike-short', x: .528, y: .575 },
+    { id: 'banded-racer-bra', x: .652, y: .385 },
+    { id: 'one-shoulder-strap-bra', x: .812, y: .405, left: true }
+  ];
+  var stageImg = $('#stageImg'), hsWrap = $('#hotspots');
+  hsWrap.innerHTML = SPOTS.map(function (s, i) {
+    var p = byId[s.id];
+    return '<a class="hs' + (s.left ? ' l' : '') + '" href="#p/' + p.id + '" style="animation-delay:' + (0.6 + i * 0.12) + 's" aria-label="Shop the ' + esc(p.name) + ', ' + money(p.price) + '"><span class="tip">' + esc(p.name) + ' <b>' + money(p.price) + '</b></span></a>';
+  }).join('');
+  function placeSpots() {
+    var W = hsWrap.clientWidth, H = hsWrap.clientHeight, iw = 2400, ih = 1340;
+    var k = Math.max(W / iw, H / ih), rw = iw * k, rh = ih * k;
+    var pos = getComputedStyle(stageImg).objectPosition.split(' ').map(parseFloat);
+    var ox = (W - rw) * pos[0] / 100, oy = (H - rh) * pos[1] / 100;
+    $$('.hs', hsWrap).forEach(function (a, i) {
+      var x = ox + SPOTS[i].x * rw, y = oy + SPOTS[i].y * rh;
+      a.style.left = x + 'px'; a.style.top = y + 'px';
+      a.hidden = x < 16 || x > W - 16;
+    });
+  }
+  placeSpots(); window.addEventListener('resize', placeSpots);
 
   // ---------- deep links: #p/<id> opens that product ----------
   function route() { var m = location.hash.match(/^#p\/(.+)$/); if (m && byId[m[1]]) openProduct(m[1], 0); }
